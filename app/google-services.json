@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "706194616765",
+    "project_id": "uasgabrielnayerwuan",
+    "storage_bucket": "uasgabrielnayerwuan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:706194616765:android:f3c60d58e62a7a317262d4",
+        "android_client_info": {
+          "package_name": "com.example.gabrielnayerwuan_uas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5isqYDwe7JlEH5jTyey1cpaKGnS7lx0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
